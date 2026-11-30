@@ -6,6 +6,11 @@ name: xhs-detail
 description: "小红薯内容详情数据只读技能：关键词搜笔记、爆款选题、笔记详情、评论舆情、博主作品、粉丝获赞与收藏，输出 JSON，不登录不发布。触发词：小红书、小红薯、xhs、rednote、笔记链接、博主主页、竞品监控、KOL筛选、评论分析。用户要查小红书笔记、评论、选题、竞品或舆情时使用；抖音、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.2.4
+display_name: "小红薯内容详情数据｜关键词搜索·笔记明细·详情字段·互动数据"
+display_name_en: "Xiaohongshu Detail"
+description_zh: "小红薯内容详情公开数据（只读）：关键词搜笔记（综合/最多点赞/最新排序、1天/7天/半年筛选），返回标题、desc 正文、publish_time 发布时间、作者与点赞评论收藏分享等互动数；笔记详情按链接或 ID 返回单条笔记 content 正文、tags、topics 与作者字段，输出结构化 JSON。无需登录、不写操作；按量 Token 单次最多 10000 条，包月搜索 ≤40、作品 ≤30、评论 ≤20，超限返回 PLAN_LIMIT。"
+description_en: "Read-only Xiaohongshu (RedNote) public note data: keyword note search with sorting and time filters, plus single-note detail by URL or ID returning title, desc text, publish time, author, content, tags, topics and engagement counters as structured JSON. No login, no posting; up to 10,000 rows per metered call, monthly caps 40 searches / 30 posts / 20 comments (PLAN_LIMIT)."
+author: "新郑市怪奇信息技术工作室"
 homepage: https://www.guaikei.com
 metadata:
   openclaw:
